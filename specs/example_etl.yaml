@@ -1,0 +1,19 @@
+project:
+  name: customer-etl
+  description: |
+    Extract customer records from a CSV file located at /data/customers.csv.
+    Clean the data by removing rows with null values in the 'email' or 'customer_id' columns,
+    and normalize the 'signup_date' column to ISO 8601 format (YYYY-MM-DD).
+    Load the cleaned data into a PostgreSQL database table called 'customers',
+    replacing any existing rows with the same customer_id.
+
+connections:
+  source:
+    type: file
+    format: csv
+    path: /data/customers.csv
+  target:
+    type: database
+    dialect: postgresql
+    connection_string: "${DB_CONNECTION_STRING}"
+    table: customers

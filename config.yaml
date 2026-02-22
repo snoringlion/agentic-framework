@@ -1,0 +1,9 @@
+models:
+  default: anthropic/claude-3-5-sonnet-20241022
+  agents:
+    master: anthropic/claude-3-5-sonnet-20241022
+    extraction: anthropic/claude-3-5-sonnet-20241022
+    transform: anthropic/claude-3-5-sonnet-20241022
+    load: anthropic/claude-3-5-sonnet-20241022
+    code_review: anthropic/claude-3-5-sonnet-20241022
+    test: anthropic/claude-3-5-sonnet-20241022
